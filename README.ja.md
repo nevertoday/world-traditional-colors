@@ -1,4 +1,4 @@
-# 中国伝統色
+# 世界の伝統色
 
 [简体中文](README.zh-CN.md) | [English](README.md) | 日本語
 
@@ -18,8 +18,8 @@
 - [用途カードを見る](https://colors.xiaoxiaodong.ai/uses.html)
 - [ローカルお気に入りを見る](https://colors.xiaoxiaodong.ai/favorites.html)
 - [Studio Skills を見る](https://colors.xiaoxiaodong.ai/skills.html)
-- [完全 ZIP をダウンロード](https://github.com/nevertoday/zhongguo-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip)
-- [Release を見る](https://github.com/nevertoday/zhongguo-traditional-colors/releases/tag/v0.1.0)
+- [完全 ZIP をダウンロード](https://github.com/nevertoday/world-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip)
+- [Release を見る](https://github.com/nevertoday/world-traditional-colors/releases/tag/v0.1.0)
 - [元の 742 色リスト](docs/chinese-color-master-list.md)
 - [742 色配色 Markdown](docs/chinese-color-harmony.md)
 - [742 色配色 CSV](docs/chinese-color-harmony.csv)
@@ -116,10 +116,10 @@
 
 ```bash
 # クローン後、使いたい skill を個人の skills フォルダにコピー
-git clone https://github.com/nevertoday/zhongguo-traditional-colors.git
-cp -r zhongguo-traditional-colors/skills/xxd-palette-builder ~/.claude/skills/
+git clone https://github.com/nevertoday/world-traditional-colors.git
+cp -r world-traditional-colors/skills/xxd-palette-builder ~/.claude/skills/
 # すべて導入する場合:
-cp -r zhongguo-traditional-colors/skills/xxd-* ~/.claude/skills/
+cp -r world-traditional-colors/skills/xxd-* ~/.claude/skills/
 ```
 
 各 skill は `references/` を同梱しているため、ネットワークなしで単独動作します。導入後は Claude Code でタスクを説明する（例:「朱砂で UI token を作って」）か、対応する skill を呼び出すと起動します。
@@ -194,7 +194,7 @@ README ではページを読みやすく保つため、代表的な 24 枚だけ
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nevertoday/zhongguo-traditional-colors&type=Date)](https://www.star-history.com/#nevertoday/zhongguo-traditional-colors&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=nevertoday/world-traditional-colors&type=Date)](https://www.star-history.com/#nevertoday/world-traditional-colors&Date)
 
 ## データについて
 

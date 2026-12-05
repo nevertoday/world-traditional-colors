@@ -1,4 +1,4 @@
-# Chinese Traditional Colors
+# World Traditional Colors
 
 [简体中文](README.zh-CN.md) | English | [日本語](README.ja.md)
 
@@ -6,7 +6,7 @@
 >
 > This is a practical workspace for moving from **finding a Chinese color to pairing, testing, and shipping it**: 742 high-resolution cards, 8,904 harmony sets, real-scene previews, shadcn themes, and terminal palettes.
 
-[**Explore the colors →**](https://colors.xiaoxiaodong.ai/) · [Build a palette from one color](https://colors.xiaoxiaodong.ai/generator.html) · [Download every high-resolution card](https://github.com/nevertoday/zhongguo-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip)
+[**Explore the colors →**](https://colors.xiaoxiaodong.ai/) · [Build a palette from one color](https://colors.xiaoxiaodong.ai/generator.html) · [Download every high-resolution card](https://github.com/nevertoday/world-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip)
 
 <p align="center">
   <a href="https://colors.xiaoxiaodong.ai/"><img src="docs/screenshots/home-gallery.png" alt="Online gallery of 742 Chinese traditional color cards"></a>
@@ -63,8 +63,8 @@ Theme Forge turns one named anchor into a full set of shadcn semantic roles, han
 Each `xxd-*` skill bundles the full color list and harmony data, so it can work independently without fetching reference data from the network.
 
 ```bash
-git clone https://github.com/nevertoday/zhongguo-traditional-colors.git
-cp -r zhongguo-traditional-colors/skills/xxd-palette-builder ~/.claude/skills/
+git clone https://github.com/nevertoday/world-traditional-colors.git
+cp -r world-traditional-colors/skills/xxd-palette-builder ~/.claude/skills/
 ```
 
 | Where the work is stuck | Skill to use |
@@ -78,7 +78,7 @@ cp -r zhongguo-traditional-colors/skills/xxd-palette-builder ~/.claude/skills/
 
 ## A small preview of the archive
 
-The README shows 12 representative cards. Browse all 742 in the [online gallery](https://colors.xiaoxiaodong.ai/#gallery), the `images/` directory, or the [Release ZIP](https://github.com/nevertoday/zhongguo-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip).
+The README shows 12 representative cards. Browse all 742 in the [online gallery](https://colors.xiaoxiaodong.ai/#gallery), the `images/` directory, or the [Release ZIP](https://github.com/nevertoday/world-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip).
 
 <!-- gallery:start -->
 <p align="center">
@@ -106,9 +106,9 @@ The README shows 12 representative cards. Browse all 742 in the [online gallery]
 
 ## Download, run locally, or reuse the data
 
-The source image set is about 998 MB, so the complete archive is distributed through [GitHub Releases](https://github.com/nevertoday/zhongguo-traditional-colors/releases/tag/v0.1.0) instead of bloating the repository.
+The source image set is about 998 MB, so the complete archive is distributed through [GitHub Releases](https://github.com/nevertoday/world-traditional-colors/releases/tag/v0.1.0) instead of bloating the repository.
 
-- [Download every high-resolution PNG](https://github.com/nevertoday/zhongguo-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip)
+- [Download every high-resolution PNG](https://github.com/nevertoday/world-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip)
 - [Browse the original 742-color list](docs/chinese-color-master-list.md)
 - [Download harmony data as CSV](docs/chinese-color-harmony.csv)
 
@@ -132,4 +132,4 @@ Issues and pull requests are welcome. New cards, corrected values, better sourci
 
 Released under the [MIT License](LICENSE). If the project saves you a round of hunting for references and repeatedly testing colors, consider starring it or sharing it with another maker.
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nevertoday/zhongguo-traditional-colors&type=Date)](https://www.star-history.com/#nevertoday/zhongguo-traditional-colors&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=nevertoday/world-traditional-colors&type=Date)](https://www.star-history.com/#nevertoday/world-traditional-colors&Date)

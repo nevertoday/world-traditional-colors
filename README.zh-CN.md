@@ -1,4 +1,4 @@
-# 中国传统配色
+# 世界传统色
 
 简体中文 | [English](README.md) | [日本語](README.ja.md)
 
@@ -6,7 +6,7 @@
 >
 > 这是一张从 **找色、配色、试色到交付** 的中国传统色工作台：742 张高清色卡、8,904 组配色关系，还能把一个颜色直接放进网页、PPT、封面、UI 主题和终端里试。
 
-[**在线开始试色 →**](https://colors.xiaoxiaodong.ai/) · [用一个颜色生成配色](https://colors.xiaoxiaodong.ai/generator.html) · [下载全部高清色卡](https://github.com/nevertoday/zhongguo-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip)
+[**在线开始试色 →**](https://colors.xiaoxiaodong.ai/) · [用一个颜色生成配色](https://colors.xiaoxiaodong.ai/generator.html) · [下载全部高清色卡](https://github.com/nevertoday/world-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip)
 
 <p align="center">
   <a href="https://colors.xiaoxiaodong.ai/"><img src="docs/screenshots/home-gallery.png" alt="742 张中国传统色卡在线资料库"></a>
@@ -72,8 +72,8 @@ Theme Forge 会把一个锚点色拆成完整的 shadcn 语义色角色，同时
 仓库中的 `xxd-*` Skills 都自带完整的 742 色清单和配色关系，复制一个目录就能独立使用，无需联网取数据。
 
 ```bash
-git clone https://github.com/nevertoday/zhongguo-traditional-colors.git
-cp -r zhongguo-traditional-colors/skills/xxd-palette-builder ~/.claude/skills/
+git clone https://github.com/nevertoday/world-traditional-colors.git
+cp -r world-traditional-colors/skills/xxd-palette-builder ~/.claude/skills/
 ```
 
 | 你卡在哪一步 | 用这个 Skill |
@@ -87,7 +87,7 @@ cp -r zhongguo-traditional-colors/skills/xxd-palette-builder ~/.claude/skills/
 
 ## 先看看这些颜色
 
-README 只展示 12 张代表色卡。完整 742 张可以在 [在线色卡库](https://colors.xiaoxiaodong.ai/#gallery)、`images/` 目录或 [Release ZIP](https://github.com/nevertoday/zhongguo-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip) 中查看。
+README 只展示 12 张代表色卡。完整 742 张可以在 [在线色卡库](https://colors.xiaoxiaodong.ai/#gallery)、`images/` 目录或 [Release ZIP](https://github.com/nevertoday/world-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip) 中查看。
 
 <!-- gallery:start -->
 <p align="center">
@@ -115,9 +115,9 @@ README 只展示 12 张代表色卡。完整 742 张可以在 [在线色卡库](
 
 ## 下载、本地运行与数据复用
 
-原图共约 998 MB，为了不让仓库变得臃肿，完整图包通过 [GitHub Release](https://github.com/nevertoday/zhongguo-traditional-colors/releases/tag/v0.1.0) 分发。
+原图共约 998 MB，为了不让仓库变得臃肿，完整图包通过 [GitHub Release](https://github.com/nevertoday/world-traditional-colors/releases/tag/v0.1.0) 分发。
 
-- [下载全部高清 PNG](https://github.com/nevertoday/zhongguo-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip)
+- [下载全部高清 PNG](https://github.com/nevertoday/world-traditional-colors/releases/latest/download/zhongguo-traditional-colors-images.zip)
 - [浏览原始 742 色清单](docs/chinese-color-master-list.md)
 - [下载配色关系 CSV](docs/chinese-color-harmony.csv)
 
@@ -141,4 +141,4 @@ npm run start
 
 项目使用 [MIT License](LICENSE) 开源。如果它帮你少做了一轮找图、抄色值和反复试色，欢迎 Star 或分享给正在做设计的人。
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nevertoday/zhongguo-traditional-colors&type=Date)](https://www.star-history.com/#nevertoday/zhongguo-traditional-colors&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=nevertoday/world-traditional-colors&type=Date)](https://www.star-history.com/#nevertoday/world-traditional-colors&Date)
